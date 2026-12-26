@@ -87,7 +87,3 @@ pagetitle: Avner A. Kreps - Research
   </div>
 </div>
 ```
-
-## Works in progress
-
-| **Antitrust Spillovers: Evidence from Meatpacking, 1917–1921**
